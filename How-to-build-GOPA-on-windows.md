@@ -17,7 +17,9 @@ goto `https://git-scm.com/downloads`, download windows version, install with def
 5.Mkdir C:\Users\Administrator\go\src\github.com\medcl
 
 6.Clone GOPA source code, open command terminal
+
 run `cd C:\Users\Administrator\go\src\github.com\medcl`
+
 run `build.bat`
 
 7.Done
